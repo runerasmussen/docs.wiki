@@ -4,6 +4,10 @@
 
 # Development
 
+**.NET Core**
+
+**ASP.NET**
+
 **Azure**
 * [Azure Functions GitHub Documentation](https://github.com/Azure/Azure-Functions)
 * [Azure Functions and Web Jobs Tools](https://marketplace.visualstudio.com/items?itemName=VisualStudioWebandAzureTools.AzureFunctionsandWebJobsTools)
