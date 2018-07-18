@@ -4,7 +4,8 @@
 
 # Development
 
-**.NET Core**
+**.NET**
+* [.NET API Browser](https://docs.microsoft.com/en-us/dotnet/api/?view=netcore-2.1)
 
 **ASP.NET**
 
