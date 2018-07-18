@@ -4,6 +4,7 @@
 
 # Coding
 * [MS Docs](https://docs.microsoft.com)
+* [MS Cloud Design Patterns](https://docs.microsoft.com/en-us/azure/architecture/patterns/)
 
 **.NET**
 * [.NET API Browser](https://docs.microsoft.com/en-us/dotnet/api/?view=netcore-2.1)
@@ -16,9 +17,16 @@
 * [Azure Functions and Web Jobs Tools](https://marketplace.visualstudio.com/items?itemName=VisualStudioWebandAzureTools.AzureFunctionsandWebJobsTools)
 
 **Javascript**
+* [From Zero to Hero in JSON with C#](https://www.c-sharpcorner.com/article/from-zero-to-hero-in-json-with-c-shar/)
+* [W3School Javascript Guide](https://www.w3schools.com/js/default.asp)
+* [Mozilla Docs](https://developer.mozilla.org/en-US/)
+* [Bootstrap](https://getbootstrap.com/)
+* [Bootstrap Themes](https://bootswatch.com/)
 * [React Basics Tutorial](https://programmingwithmosh.com/react/react-tutorial/)
 
-
+**Fonts/Icons**
+* [Font Awesome](https://fontawesome.com/)
+* [Glyphicons (Halflinks included in Bootstrap 4)](http://glyphicons.com/)
 
 # Database
 
