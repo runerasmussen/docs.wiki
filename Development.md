@@ -5,6 +5,7 @@
 # Coding
 
 **.NET**
+* [MS Docs](https://docs.microsoft.com)
 * [.NET API Browser](https://docs.microsoft.com/en-us/dotnet/api/?view=netcore-2.1)
 * [Google Cloud Client Libraries for .NET](https://github.com/GoogleCloudPlatform/google-cloud-dotnet)
 
