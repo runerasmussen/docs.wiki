@@ -17,13 +17,13 @@
 * [Azure Functions and Web Jobs Tools](https://marketplace.visualstudio.com/items?itemName=VisualStudioWebandAzureTools.AzureFunctionsandWebJobsTools)
 
 **Javascript**
-* [From Zero to Hero in JSON with C#](https://www.c-sharpcorner.com/article/from-zero-to-hero-in-json-with-c-shar/)
+* JSON: [From Zero to Hero in JSON with C#](https://www.c-sharpcorner.com/article/from-zero-to-hero-in-json-with-c-shar/)
 * [W3School Javascript Guide](https://www.w3schools.com/js/default.asp)
 * [Mozilla Docs](https://developer.mozilla.org/en-US/)
-* [Bootstrap](https://getbootstrap.com/)
-* [Bootstrap Themes](https://bootswatch.com/)
-* [Bootstrap Widgets](https://ng-bootstrap.github.io)
-* [React Basics Tutorial](https://programmingwithmosh.com/react/react-tutorial/)
+* Bootstrap: [Bootstrap Home](https://getbootstrap.com/)
+| [Bootstrap Themes](https://bootswatch.com/) 
+| [Bootstrap Widgets](https://ng-bootstrap.github.io)
+* React: [Mosh Blog Basics Tutorial](https://programmingwithmosh.com/react/react-tutorial/)
 
 **Fonts/Icons**
 * [Font Awesome](https://fontawesome.com/)
@@ -38,5 +38,6 @@
 * [Use MongoDB With Your Xamarin Apps](https://blog.xamarin.com/write-apps-using-mongodb-xamarin/)
 
 **Neo4J**
-* [Neo4J Data Integration Tools and Platform](https://neo4j.com/data-integration/)
-* [Neo4J ETL 1.2.0 Release](https://neo4j.com/blog/neo4j-etl-1-2-0-release-whats-new-and-demo/)
+* Neo4J ETL: [Neo4J blog](https://neo4j.com/blog/neo4j-etl-1-2-0-release-whats-new-and-demo/) |
+[Medium Blog](https://medium.com/neo4j/tap-into-hidden-connections-translating-your-relational-data-to-graph-d3a2591d4026) | 
+[Neo4J Data Integration Tools and Platform](https://neo4j.com/data-integration/)
