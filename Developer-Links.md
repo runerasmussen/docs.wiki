@@ -12,6 +12,6 @@ This page contains a list of links that I find useful.
 * [GitFlow Branching Strategy](https://datasift.github.io/gitflow/IntroducingGitFlow.html)
 
 
-##CI/CD Links
+## CI/CD Links
 * [MS SQL DevOps](https://www.microsoft.com/en-us/sql-server/developer-get-started/sql-devops/)
 
