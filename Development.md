@@ -22,6 +22,7 @@
 * [Mozilla Docs](https://developer.mozilla.org/en-US/)
 * [Bootstrap](https://getbootstrap.com/)
 * [Bootstrap Themes](https://bootswatch.com/)
+* [Bootstrap Widgets](https://ng-bootstrap.github.io)
 * [React Basics Tutorial](https://programmingwithmosh.com/react/react-tutorial/)
 
 **Fonts/Icons**
