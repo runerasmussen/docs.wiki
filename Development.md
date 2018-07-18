@@ -6,6 +6,7 @@
 
 **.NET**
 * [.NET API Browser](https://docs.microsoft.com/en-us/dotnet/api/?view=netcore-2.1)
+* [Google Cloud Client Libraries for .NET](https://github.com/GoogleCloudPlatform/google-cloud-dotnet)
 
 **ASP.NET**
 
