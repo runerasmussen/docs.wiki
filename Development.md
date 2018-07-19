@@ -1,10 +1,9 @@
-# Various Links
-* [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links)
-* [RegEx.com online expression builder](https://regexr.com/)
-
 # Coding
 * [MS Docs](https://docs.microsoft.com)
 * [MS Cloud Design Patterns](https://docs.microsoft.com/en-us/azure/architecture/patterns/)
+* [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links)
+* [RegEx.com online expression builder](https://regexr.com/)
+
 
 **.NET**
 * [.NET API Browser](https://docs.microsoft.com/en-us/dotnet/api/?view=netcore-2.1)
