@@ -9,6 +9,7 @@
 **.NET**
 * [.NET API Browser](https://docs.microsoft.com/en-us/dotnet/api/?view=netcore-2.1)
 * [Google Cloud Client Libraries for .NET](https://github.com/GoogleCloudPlatform/google-cloud-dotnet)
+* JSON: [From Zero to Hero in JSON with C#](https://www.c-sharpcorner.com/article/from-zero-to-hero-in-json-with-c-shar/)
 
 **ASP.NET**
 
@@ -17,12 +18,11 @@
 * [Azure Functions and Web Jobs Tools](https://marketplace.visualstudio.com/items?itemName=VisualStudioWebandAzureTools.AzureFunctionsandWebJobsTools)
 
 **Javascript**
-* JSON: [From Zero to Hero in JSON with C#](https://www.c-sharpcorner.com/article/from-zero-to-hero-in-json-with-c-shar/)
-* [W3School Javascript Guide](https://www.w3schools.com/js/default.asp)
 * [Mozilla Docs](https://developer.mozilla.org/en-US/)
+* [W3School Javascript Guide](https://www.w3schools.com/js/default.asp)
 * Bootstrap: [Bootstrap Home](https://getbootstrap.com/)
-| [Bootstrap Themes](https://bootswatch.com/) 
-| [Bootstrap Widgets](https://ng-bootstrap.github.io)
+  | [Bootstrap Themes](https://bootswatch.com/) 
+  | [Bootstrap Widgets](https://ng-bootstrap.github.io)
 * React: [Mosh Blog Basics Tutorial](https://programmingwithmosh.com/react/react-tutorial/)
 
 **Fonts/Icons**
@@ -39,5 +39,5 @@
 
 **Neo4J**
 * Neo4J ETL: [Neo4J blog](https://neo4j.com/blog/neo4j-etl-1-2-0-release-whats-new-and-demo/) |
-[Medium Blog](https://medium.com/neo4j/tap-into-hidden-connections-translating-your-relational-data-to-graph-d3a2591d4026) | 
-[Neo4J Data Integration Tools and Platform](https://neo4j.com/data-integration/)
+[Medium Blog](https://medium.com/neo4j/tap-into-hidden-connections-translating-your-relational-data-to-graph-d3a2591d4026) 
+  | [Neo4J Data Integration Tools and Platform](https://neo4j.com/data-integration/)
