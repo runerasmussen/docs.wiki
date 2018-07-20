@@ -1,7 +1,7 @@
 # Coding
 * [MS Docs](https://docs.microsoft.com)
 * [MS Cloud Design Patterns](https://docs.microsoft.com/en-us/azure/architecture/patterns/)
-* [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+* [Markdown Guide](https://www.markdownguide.org/basic-syntax)
 * [RegEx.com online expression builder](https://regexr.com/)
 
 
