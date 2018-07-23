@@ -9,6 +9,7 @@
 **.NET**
 * [.NET API Browser](https://docs.microsoft.com/en-us/dotnet/api/?view=netcore-2.1)
 * [Google Cloud Client Libraries for .NET](https://github.com/GoogleCloudPlatform/google-cloud-dotnet) 
+| [Google APIs client Library for .NET](https://github.com/google/google-api-dotnet-client)
 | [Samples](https://github.com/google/google-api-dotnet-client-samples)
 * JSON: [From Zero to Hero in JSON with C#](https://www.c-sharpcorner.com/article/from-zero-to-hero-in-json-with-c-shar/)
 
