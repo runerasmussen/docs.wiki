@@ -33,8 +33,10 @@
 
 # Database
 
+* [Rune's SQL code snippets](https://github.com/runerasmussen/docs/tree/master/code_snippets/sql)
+
 **MS SQL**
-* [SQL Server Samples](https://github.com/Microsoft/sql-server-samples)
+* [MS SQL Server Samples](https://github.com/Microsoft/sql-server-samples)
 
 **MongoDB**
 * [Use MongoDB With Your Xamarin Apps](https://blog.xamarin.com/write-apps-using-mongodb-xamarin/)
