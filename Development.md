@@ -34,6 +34,7 @@
 # Database
 
 * [Rune's SQL code snippets](https://github.com/runerasmussen/docs/tree/master/code_snippets/sql)
+* [MS SQL Row Counts](https://www.mssqltips.com/sqlservertip/2537/sql-server-row-count-for-all-tables-in-a-database/)
 
 **MS SQL**
 * [MS SQL Server Samples](https://github.com/Microsoft/sql-server-samples)
