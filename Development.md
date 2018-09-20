@@ -17,6 +17,7 @@
 **ASP.NET**
 
 **Azure**
+* [The Developer’s Guide to Azure](https://azure.microsoft.com/en-us/campaigns/developer-guide/) - common app design scenarios.
 * [Azure Functions GitHub Documentation](https://github.com/Azure/Azure-Functions)
 * [Azure Functions and Web Jobs Tools](https://marketplace.visualstudio.com/items?itemName=VisualStudioWebandAzureTools.AzureFunctionsandWebJobsTools)
 
