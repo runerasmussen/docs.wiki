@@ -29,7 +29,8 @@
   | [Bootstrap Widgets](https://ng-bootstrap.github.io)
 * React: [Mosh Blog Basics Tutorial](https://programmingwithmosh.com/react/react-tutorial/)
 
-**Fonts/Icons**
+**Fonts/Icons/Logos**
+* [Clearbit](https://clearbit.com) - Logo API
 * [Font Awesome](https://fontawesome.com/)
 * [Glyphicons (Halflinks included in Bootstrap 4)](http://glyphicons.com/)
 
