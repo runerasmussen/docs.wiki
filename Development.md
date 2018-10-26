@@ -37,6 +37,9 @@
 * [Font Awesome](https://fontawesome.com/)
 * [Glyphicons (Halflinks included in Bootstrap 4)](http://glyphicons.com/)
 
+**SAP**
+* [SAP Cloud for Customer OData API Developer's Guide](https://github.com/SAP/C4CODATAAPIDEVGUIDE)
+
 
 # Database
 
