@@ -1,5 +1,6 @@
 
 
+* [MS Learn](https://docs.microsoft.com/en-us/learn/)
 * [MS Virtual Academy](https://mva.microsoft.com/)
 * [MS Learning GitHub](https://github.com/MicrosoftLearning)
 * [Coursetro](https://coursetro.com/)
