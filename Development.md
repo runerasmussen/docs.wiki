@@ -13,6 +13,7 @@
 | [Google APIs client Library for .NET](https://github.com/google/google-api-dotnet-client)
 | [Samples](https://github.com/google/google-api-dotnet-client-samples)
 * JSON: [From Zero to Hero in JSON with C#](https://www.c-sharpcorner.com/article/from-zero-to-hero-in-json-with-c-shar/)
+* [C# 5.0 bog](http://www.bogenomcsharp.dk/kapitel/arvoggraenseflader)
 
 **ASP.NET**
 
@@ -63,4 +64,5 @@
 
 # Analytics
 * PowerBI: [Cheatsheet](https://bit.ly/cheatsheetpbi)
+  | [Modeling](https://docs.microsoft.com/en-us/power-bi/guided-learning/modeling)
 
