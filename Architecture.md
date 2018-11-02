@@ -1,9 +1,14 @@
+# Patterns
 * [Martin Fowler](https://martinfowler.com/)
 * MS Pattern & Practices: [Azure Architecture Center](http://aka.ms/mspnp)
   | [Github](https://github.com/mspnp)
   | [old patterns](https://docs.microsoft.com/en-us/previous-versions/msp-n-p/ee658117(v%3dpandp.10))
 * [Top 5 patterns](https://techbeacon.com/top-5-software-architecture-patterns-how-make-right-choice)
 * [Path to Software Architect](https://medium.com/@nvashanin/the-path-to-becoming-a-software-architect-de53f1cb310a)
+
+
+# Process
+* [SAFE](https://www.scaledagileframework.com/)
 
 
 # Security
