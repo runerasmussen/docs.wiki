@@ -19,7 +19,8 @@
 
 **Azure**
 * [The Developer’s Guide to Azure](https://azure.microsoft.com/en-us/campaigns/developer-guide/) - common app design scenarios.
-* [Azure Functions GitHub Documentation](https://github.com/Azure/Azure-Functions)
+* Azure Functions: [Docs](https://docs.microsoft.com/en-us/azure/azure-functions/)
+  | [GitHub](https://github.com/Azure/Azure-Functions)
 * [Azure Functions and Web Jobs Tools](https://marketplace.visualstudio.com/items?itemName=VisualStudioWebandAzureTools.AzureFunctionsandWebJobsTools)
 * MS Graph: [Docs](https://developer.microsoft.com/en-us/graph/docs/concepts/v1-overview)
   | [Graph Explorer](https://developer.microsoft.com/en-us/graph/graph-explorer)
