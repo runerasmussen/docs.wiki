@@ -65,9 +65,10 @@
   | [Neo4J Data Integration Tools and Platform](https://neo4j.com/data-integration/)
 
 
-# Analytics
+# Reporting / Analytics
 * PowerBI: [Cheatsheet](https://bit.ly/cheatsheetpbi)
   | [Modeling](https://docs.microsoft.com/en-us/power-bi/guided-learning/modeling)
+  | [Row Level Security](https://docs.microsoft.com/en-us/power-bi/service-admin-rls)
 
 
 # API sources
