@@ -1,3 +1,8 @@
+For me - and you - this page contain links to content I find useful when developing solutions.
+
+The list is not complete and is not considered an accurate reflection of my work experience.
+
+
 # Coding
 * [Fuget.org](https://www.fuget.org) - Nuget package API browser
 * [MS Docs](https://docs.microsoft.com)
