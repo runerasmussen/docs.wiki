@@ -11,7 +11,8 @@
 * Notepad++
 * WinMerge
 * Fiddler
-* [Postman](https://www.getpostman.com/)
+* REST Client: [Postman](https://www.getpostman.com/)
+  | [Insomnia](https://insomnia.rest/)
 * [ZoomIT](https://docs.microsoft.com/en-us/sysinternals/downloads/zoomit)
 
 ## Browsers
