@@ -77,6 +77,10 @@ The list is not complete and is not considered an accurate reflection of my work
   | [Row Level Security](https://docs.microsoft.com/en-us/power-bi/service-admin-rls)
 
 
+# Machine Learning
+* [ML.NET](https://docs.microsoft.com/en-us/dotnet/machine-learning/)
+
+
 # API sources
 * [Virk Data - Danish public data](http://datahub.virk.dk/data/search)
 
