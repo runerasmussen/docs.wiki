@@ -55,7 +55,8 @@ The list is not complete and is not considered an accurate reflection of my work
 **MS SQL**
 * Snippets: [Rune's SQL code snippets](https://github.com/runerasmussen/docs/tree/master/code_snippets/sql) | [Row Counts blog](https://www.mssqltips.com/sqlservertip/2537/sql-server-row-count-for-all-tables-in-a-database/)
 * [MS SQL Server Samples](https://github.com/Microsoft/sql-server-samples)
-* Move data: [SQL Data Sync](https://docs.microsoft.com/en-us/azure/sql-database/sql-database-sync-data)
+* Move data: [Azure Feature Pack for SSIS](https://docs.microsoft.com/en-us/sql/integration-services/azure-feature-pack-for-integration-services-ssis?view=sql-server-2017)
+  | [SQL Data Sync](https://docs.microsoft.com/en-us/azure/sql-database/sql-database-sync-data)
   | [Data Management Gateway](https://msdn.microsoft.com/en-us/library/dn879362.aspx)
   | [BCP](https://docs.microsoft.com/en-us/azure/sql-database/sql-database-load-from-csv-with-bcp)
 
