@@ -75,6 +75,7 @@ The list is not complete and is not considered a reflection of my work experienc
 * PowerBI: [Cheatsheet](https://bit.ly/cheatsheetpbi)
   | [Modeling](https://docs.microsoft.com/en-us/power-bi/guided-learning/modeling)
   | [Row Level Security](https://docs.microsoft.com/en-us/power-bi/service-admin-rls)
+* Azure Analysis Services: [Dynamic Row Level Security](https://docs.microsoft.com/en-us/power-bi/desktop-tutorial-row-level-security-onprem-ssas-tabular)
 
 
 # Machine Learning
