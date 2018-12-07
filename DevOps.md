@@ -2,6 +2,7 @@
 * [MS Release Flow](https://docs.microsoft.com/en-us/azure/devops/learn/devops-at-microsoft/release-flow)
 * [GitFlow Branching Strategy](https://datasift.github.io/gitflow/IntroducingGitFlow.html)
 * [Azure Repos Git Tutorial](https://docs.microsoft.com/en-us/azure/devops/repos/git/gitworkflow?view=vsts)
+* [Git Credential Manager](https://github.com/Microsoft/Git-Credential-Manager-for-Windows/wiki/How-the-Git-Credential-Managers-works)
 
 
 ## CI/CD
