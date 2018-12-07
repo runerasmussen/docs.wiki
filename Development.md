@@ -1,4 +1,4 @@
-For me - and you - this page contain links to content I find useful when architecting / developing solutions.
+For me - and you - this page contain links to content I find useful when architecting / developing solutions or things I expect to find useful in new assignments.
 
 It is not considered a reflection of my work experience!
 
