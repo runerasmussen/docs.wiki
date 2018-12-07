@@ -1,6 +1,6 @@
 For me - and you - this page contain links to content I find useful when architecting / developing solutions or things I expect to find useful in new assignments.
 
-It is not considered a reflection of my work experience!
+It is not considered a reflection of my work experience and I may or may not have used these in practice.
 
 
 # Coding
