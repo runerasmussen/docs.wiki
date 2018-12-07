@@ -1,4 +1,4 @@
-For me - and you - this page contain links to content I find useful when developing solutions.
+For me - and you - this page contain links to content I find useful when architecting / developing solutions.
 
 The list is not complete and is not considered a reflection of my work experience.
 
