@@ -28,6 +28,8 @@ It is not considered a reflection of my work experience and I may or may not hav
   | [GitHub](https://github.com/Azure/Azure-Functions)
   | [Functions 2.0 blog](https://azure.microsoft.com/en-us/blog/introducing-azure-functions-2-0/)
   | [Version comparison](https://docs.microsoft.com/en-us/azure/azure-functions/functions-versions)
+  | [C# Binding sample](https://github.com/markheath/funcs-todo-csharp)
+  | [CRUD REST sample](https://markheath.net/post/azure-functions-rest-csharp-bindings)
 * [Azure Functions and Web Jobs Tools](https://marketplace.visualstudio.com/items?itemName=VisualStudioWebandAzureTools.AzureFunctionsandWebJobsTools)
 * MS Graph: [Docs](https://developer.microsoft.com/en-us/graph/docs/concepts/v1-overview)
   | [Graph Explorer](https://developer.microsoft.com/en-us/graph/graph-explorer)
