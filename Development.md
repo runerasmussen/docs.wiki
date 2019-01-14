@@ -66,6 +66,7 @@ It is not considered a reflection of my work experience and I may or may not hav
 * [Use MongoDB With Your Xamarin Apps](https://blog.xamarin.com/write-apps-using-mongodb-xamarin/)
 
 **Neo4J**
+* [Neo4J Cypher Refcard](https://neo4j.com/docs/cypher-refcard/current/)
 * Neo4J .NET: [GitHub .NET driver](https://github.com/neo4j/neo4j-dotnet-driver)
   | [Introduction article](https://www.codeproject.com/Articles/1066378/Introduction-to-Graph-Databases-using-Neo-J-and-it)
 * Neo4J ETL: [Neo4J blog](https://neo4j.com/blog/neo4j-etl-1-2-0-release-whats-new-and-demo/) |
