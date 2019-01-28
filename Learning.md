@@ -5,3 +5,4 @@
 * [MS Learning GitHub](https://github.com/MicrosoftLearning)
 * [Coursetro](https://coursetro.com/)
 * [MS Hands-On Labs](https://labondemand.com/Event/MSHandsOnLabs/Home)
+* [Open edX](https://open.edx.org/)
