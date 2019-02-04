@@ -70,6 +70,7 @@ It is not considered a reflection of my work experience and I may or may not hav
   | [Cypher Manual](https://neo4j.com/docs/cypher-manual/current/)
 * Neo4J .NET: [GitHub .NET driver](https://github.com/neo4j/neo4j-dotnet-driver)
   | [Introduction article](https://www.codeproject.com/Articles/1066378/Introduction-to-Graph-Databases-using-Neo-J-and-it)
+  | [Graph Database with Neo4j and a .NET Client](https://thenewstack.io/graph-database-neo4j-net-client/)
 * Neo4J ETL: [Neo4J blog](https://neo4j.com/blog/neo4j-etl-1-2-0-release-whats-new-and-demo/) |
 [Medium Blog](https://medium.com/neo4j/tap-into-hidden-connections-translating-your-relational-data-to-graph-d3a2591d4026) 
   | [Neo4J Data Integration Tools and Platform](https://neo4j.com/data-integration/)
