@@ -1,4 +1,5 @@
 # Patterns
+* [.NET Design Patterns](https://www.dofactory.com/net/design-patterns)
 * [Martin Fowler](https://martinfowler.com/)
 * MS Pattern & Practices: [Azure Architecture Center](http://aka.ms/mspnp)
   | [Github](https://github.com/mspnp)
