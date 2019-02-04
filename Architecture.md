@@ -9,7 +9,7 @@
 
 
 # Process
-* [Scrum](https://www.scrum.org/resources/what-is-scrum)
+* [Scrum](https://www.scrum.org/resources/scrum-guide)
 * [SAFE](https://www.scaledagileframework.com/)
 
 
