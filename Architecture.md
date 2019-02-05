@@ -9,7 +9,8 @@
 
 
 # Process
-* [Scrum](https://www.scrum.org/resources/scrum-guide)
+* Scrum: [Scrum Guide](https://www.scrum.org/resources/scrum-guide)
+  | [Suggested Reading PSM](https://www.scrum.org/resources/suggested-reading-professional-scrum-master)
 * [SAFE](https://www.scaledagileframework.com/)
 
 
