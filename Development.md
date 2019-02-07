@@ -5,7 +5,7 @@ It is not considered a reflection of my work experience and I may or may not hav
 
 # Coding
 * [Fuget.org](https://www.fuget.org) - Nuget package API browser
-* [MS Docs](https://docs.microsoft.com)
+* [MS Docs](https://docs.com)
 * [MS Cloud Design Patterns](https://docs.microsoft.com/en-us/azure/architecture/patterns/)
 * [Markdown Cheatsheet](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
 * [RegEx.com online expression builder](https://regexr.com/)
