@@ -35,6 +35,9 @@ It is not considered a reflection of my work experience and I may or may not hav
   | [Graph Explorer](https://developer.microsoft.com/en-us/graph/graph-explorer)
   | [.NET SDK](https://github.com/microsoftgraph/msgraph-sdk-dotnet)
 
+**Python**
+* [W3C Tutorial](https://www.w3schools.com/python/)
+
 **Javascript**
 * [Mozilla Docs](https://developer.mozilla.org/en-US/)
 * [W3School Javascript Guide](https://www.w3schools.com/js/default.asp)
@@ -89,4 +92,3 @@ It is not considered a reflection of my work experience and I may or may not hav
 
 # API sources
 * [Virk Data - Danish public data](http://datahub.virk.dk/data/search)
-
