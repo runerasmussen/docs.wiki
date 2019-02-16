@@ -1,5 +1,6 @@
 ## Source Control
 * [MS Release Flow](https://docs.microsoft.com/en-us/azure/devops/learn/devops-at-microsoft/release-flow)
+  | [blog](https://devblogs.microsoft.com/devops/release-flow-how-we-do-branching-on-the-vsts-team/)
 * [GitFlow Branching Strategy](https://datasift.github.io/gitflow/IntroducingGitFlow.html)
 * [Azure Repos Git Tutorial](https://docs.microsoft.com/en-us/azure/devops/repos/git/gitworkflow?view=vsts)
 * [Git Credential Manager](https://github.com/Microsoft/Git-Credential-Manager-for-Windows/wiki/How-the-Git-Credential-Managers-works)
