@@ -72,6 +72,7 @@ It is not considered a reflection of my work experience and I may or may not hav
 **Neo4J**
 * Cypher: [Cypher Refcard](https://neo4j.com/docs/cypher-refcard/current/)
   | [Cypher Manual](https://neo4j.com/docs/cypher-manual/current/)
+* APOC: [LoadJSON](https://neo4j-contrib.github.io/neo4j-apoc-procedures/#load-json)
 * Neo4J .NET: [GitHub .NET driver](https://github.com/neo4j/neo4j-dotnet-driver)
   | [Introduction article](https://www.codeproject.com/Articles/1066378/Introduction-to-Graph-Databases-using-Neo-J-and-it)
   | [Graph Database with Neo4j and a .NET Client](https://thenewstack.io/graph-database-neo4j-net-client/)
