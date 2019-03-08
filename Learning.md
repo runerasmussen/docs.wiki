@@ -1,4 +1,3 @@
-
 Academic:
 * [Coursera](https://www.coursera.org/)
 * [Udacity](https://eu.udacity.com/)
