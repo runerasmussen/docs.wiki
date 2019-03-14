@@ -53,6 +53,7 @@ It is not considered a reflection of my work experience and I may or may not hav
 * [Clearbit](https://clearbit.com) - Logo API
 * [Font Awesome](https://fontawesome.com/)
 * [Glyphicons (Halflinks included in Bootstrap 4)](http://glyphicons.com/)
+* [Favicon generator](https://realfavicongenerator.net/)
 
 **SAP**
 * [SAP Cloud for Customer OData API Developer's Guide](https://github.com/SAP/C4CODATAAPIDEVGUIDE)
