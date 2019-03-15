@@ -4,6 +4,7 @@
 * [GitFlow Branching Strategy](https://datasift.github.io/gitflow/IntroducingGitFlow.html)
 * [Azure Repos Git Tutorial](https://docs.microsoft.com/en-us/azure/devops/repos/git/gitworkflow?view=vsts)
 * [Git Credential Manager](https://github.com/Microsoft/Git-Credential-Manager-for-Windows/wiki/How-the-Git-Credential-Managers-works)
+* [Git, duplicating a repo](https://help.github.com/en/articles/duplicating-a-repository)
 
 
 ## CI/CD
