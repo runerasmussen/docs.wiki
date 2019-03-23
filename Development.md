@@ -14,6 +14,7 @@ It is not considered a reflection of my work experience and I may or may not hav
 
 **.NET**
 * [.NET API Browser](https://docs.microsoft.com/en-us/dotnet/api/?view=netcore-2.1)
+* [Dependency Injection](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/dependency-injection?view=aspnetcore-2.2#overview-of-dependency-injection)
 * [.NET Design Patterns](https://www.dofactory.com/net/design-patterns)
 * Query an API via HttpClientFactory: [sample](https://github.com/KevinDockx/HttpClientInNetCore)
 * [NSwagStudio](https://github.com/RSuter/NSwag/wiki/NSwagStudio) to generate DTO class from OpenAPI spec
