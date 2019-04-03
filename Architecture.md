@@ -1,4 +1,5 @@
 # Patterns
+* [S.O.L.I.D](https://medium.com/@mirzafarrukh13/solid-design-principles-c-de157c500425)
 * [.NET Design Patterns](https://www.dofactory.com/net/design-patterns)
 * [Martin Fowler](https://martinfowler.com/)
 * MS Pattern & Practices: [Azure Architecture Center](http://aka.ms/mspnp)
