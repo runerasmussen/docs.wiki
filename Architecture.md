@@ -1,4 +1,5 @@
 # Patterns
+* [Azure App Architecture Styles](https://docs.microsoft.com/en-us/azure/architecture/guide/architecture-styles/)
 * [S.O.L.I.D](https://medium.com/@mirzafarrukh13/solid-design-principles-c-de157c500425)
 * [.NET Design Patterns](https://www.dofactory.com/net/design-patterns)
 * [Martin Fowler](https://martinfowler.com/)
