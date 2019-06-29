@@ -70,6 +70,7 @@ It is not considered a reflection of my work experience and I may or may not hav
   | [SQL Data Sync](https://docs.microsoft.com/en-us/azure/sql-database/sql-database-sync-data)
   | [Data Management Gateway](https://msdn.microsoft.com/en-us/library/dn879362.aspx)
   | [BCP](https://docs.microsoft.com/en-us/azure/sql-database/sql-database-load-from-csv-with-bcp)
+* [DacPac CICD](https://docs.microsoft.com/en-us/azure/devops/pipelines/targets/azure-sqldb?view=azure-devops&tabs=yaml)
 
 **MongoDB**
 * [Use MongoDB With Your Xamarin Apps](https://blog.xamarin.com/write-apps-using-mongodb-xamarin/)
