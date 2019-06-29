@@ -8,6 +8,7 @@
   | [old patterns](https://docs.microsoft.com/en-us/previous-versions/msp-n-p/ee658117(v%3dpandp.10))
 * [Top 5 patterns](https://techbeacon.com/top-5-software-architecture-patterns-how-make-right-choice)
 * [Path to Software Architect](https://medium.com/@nvashanin/the-path-to-becoming-a-software-architect-de53f1cb310a)
+* [Solution Architecture Document example](http://ptgmedia.pearsoncmg.com/images/9780321802057/downloads/SolutionArchitectureExample.pdf)
 
 
 # Process
