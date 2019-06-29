@@ -1,6 +1,14 @@
 ## IDE
-* Visual Studio
 * Visual Studio Code
+* Visual Studio
+* Visual Studio Extensions used in VS2017:
+  1. GitHub Extension for Visual Studio
+  1. Mads Kristen Power Pack various extensions
+  1. Markdown Editor by Mads Kristensen
+  1. Angular 2 Snippet Pack by Mads Kristensen
+  1. Microsoft Visual Studio Installer Projects
+  1. NUnit 3 Test Adapter
+  1. Microsoft Integration Services Projects
 
 ## Database
 * [SQL Server Management Studio](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms)
