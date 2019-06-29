@@ -14,6 +14,7 @@
   | [ScrumGuides.org Scrum Guide](https://www.scrumguides.org/scrum-guide.html)
   | [Suggested Reading PSM](https://www.scrum.org/resources/suggested-reading-professional-scrum-master)
 * [SAFE](https://www.scaledagileframework.com/)
+* [Planning Poker](https://play.planningpoker.com), alternatively use VSTS extension!
 
 
 # Security
