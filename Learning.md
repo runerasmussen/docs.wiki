@@ -10,3 +10,4 @@ Professional:
 * [MS Hands-On Labs](https://labondemand.com/Event/MSHandsOnLabs/Home)
 * [Open edX](https://open.edx.org/)
 * [MS Partner Training](https://partner.microsoft.com/en-US/training/training-center)
+* [MS Tech Community](https://techcommunity.microsoft.com/)
