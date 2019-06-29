@@ -12,3 +12,4 @@
 * [Secure DevOps Kit for Azure](https://github.com/azsk/DevOpsKit-docs)
 * [Azure Resource Manager Template Best Practices](https://blogs.msdn.microsoft.com/mvpawardprogram/2018/05/01/azure-resource-manager/)
 * [MS SQL DevOps](https://www.microsoft.com/en-us/sql-server/developer-get-started/sql-devops/)
+* [Building VS 2015 Setup Projects in CI](https://colinsalmcorner.com/post/building-vs-2015-setup-projects-in-team-build)
