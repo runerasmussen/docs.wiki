@@ -63,7 +63,9 @@ It is not considered a reflection of my work experience and I may or may not hav
 # Database
 
 **MS SQL**
-* Snippets: [Rune's SQL code snippets](https://github.com/runerasmussen/docs/tree/master/code_snippets/sql) | [Row Counts blog](https://www.mssqltips.com/sqlservertip/2537/sql-server-row-count-for-all-tables-in-a-database/)
+* Snippets: [Rune's SQL code snippets](https://github.com/runerasmussen/docs/tree/master/code_snippets/sql) 
+  | [Row Counts blog](https://www.mssqltips.com/sqlservertip/2537/sql-server-row-count-for-all-tables-in-a-database/)
+  | [SqlServerCentral scripts](https://www.sqlservercentral.com/scripts)
 * [MS SQL Server Samples](https://github.com/Microsoft/sql-server-samples)
 * Move data: [Bulk Insert from storage acct](https://docs.microsoft.com/en-us/sql/relational-databases/import-export/examples-of-bulk-access-to-data-in-azure-blob-storage?view=sql-server-2017) 
   | [Azure Feature Pack for SSIS](https://docs.microsoft.com/en-us/sql/integration-services/azure-feature-pack-for-integration-services-ssis?view=sql-server-2017)
