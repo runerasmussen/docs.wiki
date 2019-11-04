@@ -24,6 +24,7 @@
   | [Insomnia](https://insomnia.rest/)
 * [ZoomIT](https://docs.microsoft.com/en-us/sysinternals/downloads/zoomit)
 * [TreeSize Free](https://www.jam-software.com/treesize_free/)
+* Visio: [Microsoft Integration Stencils Pack](https://gallery.technet.microsoft.com/Collection-of-Integration-e6a3f4d0)
 
 ## Browsers
 * Chrome
