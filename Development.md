@@ -66,6 +66,7 @@ It is not considered a reflection of my work experience and I may or may not hav
 * Snippets: [Rune's SQL code snippets](https://github.com/runerasmussen/docs/tree/master/code_snippets/sql) 
   | [Row Counts blog](https://www.mssqltips.com/sqlservertip/2537/sql-server-row-count-for-all-tables-in-a-database/)
   | [SqlServerCentral scripts](https://www.sqlservercentral.com/scripts)
+* [MS SQL Server versions list](https://sqlserverbuilds.blogspot.com/) incl. Service Packs and CU's.
 * [MS SQL Server Samples](https://github.com/Microsoft/sql-server-samples)
 * SSIS: [Best Practice for SSIS package retries](https://techcommunity.microsoft.com/t5/sql-server-integration-services/best-practice-recommendation-for-ssis-package-execution-retries/ba-p/964881)
   | [Stairway to SSIS](https://www.sqlservercentral.com/stairways/stairway-to-integration-services)
