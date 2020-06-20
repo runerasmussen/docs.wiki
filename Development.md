@@ -71,6 +71,7 @@ It is not considered a reflection of my work experience and I may or may not hav
 * [MS SQL Server Samples](https://github.com/Microsoft/sql-server-samples)
 * SSDT: [DacPac CICD](https://docs.microsoft.com/en-us/azure/devops/pipelines/targets/azure-sqldb?view=azure-devops&tabs=yaml)
   | [How to fix ten SSDT deployment snags](https://www.red-gate.com/simple-talk/sql/database-delivery/fix-ten-ssdt-deployment-snags-without-readyroll/)
+  | [SSDT DB References](https://www.red-gate.com/simple-talk/sql/sql-tools/sql-server-data-tools-(ssdt)-and-database-references-/)
 * SSIS: [Best Practice for SSIS package retries](https://techcommunity.microsoft.com/t5/sql-server-integration-services/best-practice-recommendation-for-ssis-package-execution-retries/ba-p/964881)
   | [Stairway to SSIS](https://www.sqlservercentral.com/stairways/stairway-to-integration-services)
 * Move data: [Bulk Insert from storage acct](https://docs.microsoft.com/en-us/sql/relational-databases/import-export/examples-of-bulk-access-to-data-in-azure-blob-storage?view=sql-server-2017) 
