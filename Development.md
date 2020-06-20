@@ -69,6 +69,8 @@ It is not considered a reflection of my work experience and I may or may not hav
   | [Static Table Merge](https://github.com/readyroll/generate-sql-merge)
 * [MS SQL Server versions list](https://sqlserverbuilds.blogspot.com/) incl. Service Packs and CU's.
 * [MS SQL Server Samples](https://github.com/Microsoft/sql-server-samples)
+* SSDT: [DacPac CICD](https://docs.microsoft.com/en-us/azure/devops/pipelines/targets/azure-sqldb?view=azure-devops&tabs=yaml)
+  | [How to fix ten SSDT deployment snags](https://www.red-gate.com/simple-talk/sql/database-delivery/fix-ten-ssdt-deployment-snags-without-readyroll/)
 * SSIS: [Best Practice for SSIS package retries](https://techcommunity.microsoft.com/t5/sql-server-integration-services/best-practice-recommendation-for-ssis-package-execution-retries/ba-p/964881)
   | [Stairway to SSIS](https://www.sqlservercentral.com/stairways/stairway-to-integration-services)
 * Move data: [Bulk Insert from storage acct](https://docs.microsoft.com/en-us/sql/relational-databases/import-export/examples-of-bulk-access-to-data-in-azure-blob-storage?view=sql-server-2017) 
@@ -76,7 +78,6 @@ It is not considered a reflection of my work experience and I may or may not hav
   | [SQL Data Sync](https://docs.microsoft.com/en-us/azure/sql-database/sql-database-sync-data)
   | [Data Management Gateway](https://msdn.microsoft.com/en-us/library/dn879362.aspx)
   | [BCP](https://docs.microsoft.com/en-us/azure/sql-database/sql-database-load-from-csv-with-bcp)
-* [DacPac CICD](https://docs.microsoft.com/en-us/azure/devops/pipelines/targets/azure-sqldb?view=azure-devops&tabs=yaml)
 * Server Performance check: [BPCheck](https://github.com/microsoft/tigertoolbox/tree/master/BPCheck)
 
 **MongoDB**
