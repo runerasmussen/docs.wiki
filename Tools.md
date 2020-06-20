@@ -13,7 +13,7 @@
 ## Database
 * [Sql Server Data Tools](https://docs.microsoft.com/en-us/sql/ssdt/download-sql-server-data-tools-ssdt?view=sql-server-2017#install-analysis-services-integration-services-and-reporting-services-tools)
 * [SQL Server Management Studio](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms)
-* PragmaticWorks BIxPress
+* PragmaticWorks/SentryOne BIxPress
 
 
 ## Utilities
